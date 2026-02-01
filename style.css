@@ -1,0 +1,51 @@
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #222;
+    z-index: 1000;
+}
+
+/* A lista que rola pro lado */
+.nav-lista {
+    display: flex;             /* Coloca um do lado do outro */
+    overflow-x: auto;          /* Ativa a rolagem horizontal */
+    white-space: nowrap;       /* Impede que os itens pulem pra linha de baixo */
+    padding: 15px;
+    gap: 20px;                 /* Espaço entre os itens */
+    list-style: none;
+    -webkit-overflow-scrolling: touch; /* Rolagem suave no celular */
+}
+
+/* Estilização básica dos links */
+.nav-lista li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    padding: 8px 15px;
+    background: #444;
+    border-radius: 5px;
+}
+
+.nav-lista li a:hover {
+    background: #ff4757;
+}
+
+/* Esconder a barra de rolagem (opcional, pra ficar mais limpo) */
+.nav-lista::-webkit-scrollbar {
+    height: 5px;
+}
+.nav-lista::-webkit-scrollbar-thumb {
+    background: red;
+    border-radius: 10px;
+}
+
+/* Só pra dar espaço pro conteúdo não sumir embaixo do header */
+body {
+    padding-top: 80px;
+    background: #f4f4f4;
+}
